@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "compounds": [
+    {
+      "name": "Fullstack (.NET + React)",
+      "configurations": ["Backend .NET", "Frontend Vite"]
+    }
+  ],
+  "configurations": [
+    {
+      "name": "Backend .NET",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/bin/Debug/net8.0/CafeProject.ll",
+      "args": [],
+      "cwd": "${workspaceFolder}/src/CafeProject",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "preLaunchTask": "build"
+    },
+    {
+      "name": "Frontend Vite",
+      "type": "pwa-chrome",
+      "request": "launch",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/cafe-ui/src"
+    }
+  ]
+}

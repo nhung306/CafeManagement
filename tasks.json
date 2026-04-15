@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "command": "dotnet build",
+      "type": "process",
+      "problemMatcher": "$msCompile",
+      "options": {
+        "cwd": "${workspaceFolder}/src/CafeProject"
+      }
+    },
+    {
+      "label": "run-backend",
+      "command": "dotnet run",
+      "type": "process",
+      "options": {
+        "cwd": "${workspaceFolder}/src/CafeProject"
+      }
+    },
+    {
+      "label": "run-frontend",
+      "command": "npm run dev",
+      "type": "process",
+      "options": {
+        "cwd": "${workspaceFolder}/cafe-ui"
+      }
+    }
+  ]
+}

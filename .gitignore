@@ -1,0 +1,56 @@
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Node
+node_modules/
+
+# Vite
+dist/
+
+# .NET
+*.dbmdl
+*.bak
+*.backup
+*.nupkg
+*.snupkg
+*.symbols.nupkg
+*.vs/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+# Temporary files
+*.tmp
+*.temp
+
+# ASP.NET
+project.lock.json
+project.fragment.lock.json
+
+# Authentication
+*.pfx
+
+# Local env files
+.env
+.env.*
